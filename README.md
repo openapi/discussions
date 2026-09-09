@@ -44,9 +44,9 @@ contribution.
 | [💡 Ideas](https://github.com/orgs/openapi/discussions/categories/ideas) | What should exist and does not yet. Integrations, tools, SDKs, recipes. |
 | [💬 General](https://github.com/orgs/openapi/discussions/categories/general) | API design, tooling, workflows, and opinions about both. |
 | [🙌 Show and tell](https://github.com/orgs/openapi/discussions/categories/show-and-tell) | Something you built. Small is welcome — small is better, actually. |
-| [🤖 Open Source AI](https://github.com/orgs/openapi/discussions/categories/open-source-ai) | Agents, MCP servers, evals, and everything that happens when an LLM meets a real API. |
-| [❓ Q&A](https://github.com/orgs/openapi/discussions/categories/q-a) | Questions with an answer. Ask, and mark what solved it. |
-| [📊 Polls](https://github.com/orgs/openapi/discussions/categories/polls) | Quick calls where a vote says more than a comment. |
+| [🧠 Open Source AI](https://github.com/orgs/openapi/discussions/categories/open-source-ai) | Agents, MCP servers, evals, and everything that happens when an LLM meets a real API. |
+| [🙏 Q&A](https://github.com/orgs/openapi/discussions/categories/q-a) | Questions with an answer. Ask, and mark what solved it. |
+| [🗳 Polls](https://github.com/orgs/openapi/discussions/categories/polls) | Quick calls where a vote says more than a comment. |
 | [💓 Openapi Pulse](https://github.com/orgs/openapi/discussions/categories/openapi-pulse) | The editions of the Pulse — see below. |
 | [📣 Announcements](https://github.com/orgs/openapi/discussions/categories/announcements) | Releases and news from the Openapi team. |
 
